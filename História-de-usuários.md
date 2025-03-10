@@ -30,3 +30,32 @@ HU03- Como médico, desejo identificar a autenticidade do receituário médico e
 •	Dado: Que o médico receba um receituário médico inválido do paciente.
 •	Quando: O paciente faz a solicitação de um remédio que requer receituário médico.
 •	Então: O profissional verifica um problema na integridade do documento e nega a solicitação do sistema.	
+
+
+HU03 – Como médico, eu quero visualizar as consultas pelas quais erei atender
+•	Dado: Que a pessoa está logada como médico e tem consultas para atender 
+•	Quando: O médico clica na aba de consultas
+•	Então: O sistema disponibiliza as consultas disponíveis
+
+•	Dado: Que a pessoa está logada como médico e não há consultas para atender
+•	Quando: O médico clica na aba de consultas
+•	Então: O sistema avisa que não há consultas para atender
+
+HU04 – Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes
+•	Dado: Que o paciente tenha efetuado a compra de algum remédio
+•	Quando: O paciente
+•	Então: O remédio será entregue
+
+•	Dado: Que não tenha o remédio em estoque
+•	Quando: O paciente adicionar o remédio em seu carrinho
+•	Então: O sistema enviará uma mensagem de que não há aquele remédio em estoque
+
+•	Dado: Que tenha remédio no estoque e que o produto, por algum, não chegue ao paciente
+•	Quando: O paciente realizar a compra do remédio e colocar seu endereço
+•	Então: O sistema enviará uma mensagem de que houve um problema com o envio do remédio
+
+
+HU00: Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas
+•	Dado: O dono de farmácia esteja logado no sistema
+•	Quando: O dono de farmácia clicar na aba de carteira
+•	Então: O sistema exibirá seu saldo
