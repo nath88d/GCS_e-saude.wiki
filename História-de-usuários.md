@@ -1,13 +1,21 @@
-- RF01: Realizar consulta online com o paciente.
+| História de Usuários | Definição |
+|----------|----------|
+| HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online. |
+| HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. |
+| HU03 | Dado 8 |
 
-HU01- Como paciente do aplicativo, eu quero realizar uma consulta online.
-•	Dado: Que a pessoa está logado no sistema como paciente para conseguir realizar uma consulta.
-•	Quando: O paciente clicar na aba de consultas online.
-•	Então: O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica.
 
-•	Dado: Que a pessoa não está logada como paciente.
-•	Quando: O paciente clicar na aba de consultas online.
-•	Então: O sistema fornece uma notificação de erro na tela da pessoa.
+| História de Usuários | Dado | Quando | Então |
+|----------|----------|----------|--------|
+| HU01 | Que a pessoa está logado no sistema como paciente para conseguir realizar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica. |
+| HU01 | Que a pessoa não está logada como paciente. | O paciente clicar na aba de consultas online. | O sistema fornece uma notificação de erro na tela da pessoa. |
+| HU02 | Que a pessoa esteja com meu receituário médico validado em mãos. | O paciente confirma a solicitação dos medicamentos adicionados no carrinho. | O sistema libera a compra após a validação do receituário médico pela API do dr. consulta. |
+| HU0  |  |  |  |
+| HU0  |  |  |  |
+| HU0  |  |  |  |
+| HU0  |  |  |  |
+
+
 
 - RF02: Receber e validar receita médica. 
 HU02- Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos.
@@ -59,3 +67,5 @@ HU00: Como dono de farmácia, eu gostaria de visualizar a minha carteira de vend
 •	Dado: O dono de farmácia esteja logado no sistema
 •	Quando: O dono de farmácia clicar na aba de carteira
 •	Então: O sistema exibirá seu saldo
+
+
