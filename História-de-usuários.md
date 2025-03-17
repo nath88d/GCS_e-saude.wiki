@@ -5,6 +5,9 @@
 | HU03 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. ||
 | HU04 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. ||
 | HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
+| HU06 | Como paciente, eu quero realizar o cadastro no aplicativo. ||
+| HU07 | Como médico, eu quero realizar o cadastro no aplicativo para realizar consultas médicas||
+| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
@@ -18,6 +21,9 @@
 | HU04 | Que o entregador esteja logado em seu sistema de entregas. | O entregador clicar na aba de endereços. | O sistema mostra o endereço do paciente. |
 | HU04 | Que o entregador esteja logado em seu sistema de entregas. | O entregador clicar na aba de endereços. | O sistema avisará que não há endereços para entrega no momento. |
 | HU05 | O dono de farmácia esteja logado no sistema. | O dono de farmácia clicar na aba de carteira. | O sistema exibirá seu saldo. |
+| HU06 | O paciente não tenha feito o cadastro no sistema. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
+
+
 
 
 •	Dado: Que tenha remédio no estoque e que o produto, por algum, não chegue ao paciente
