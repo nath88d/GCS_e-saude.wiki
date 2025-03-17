@@ -7,7 +7,9 @@
 | HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas. ||
 | HU06 | Como paciente, eu quero realizar o cadastro no aplicativo. ||
 | HU07 | Como médico, eu quero realizar o cadastro no aplicativo para realizar consultas médicas.||
-| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas. ||
+| HU08 | Como paciente, eu quero realizar o login no aplicativo.  ||
+| HU09 | Como médico, eu quero realizar o login no aplicativo.  ||
+
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
