@@ -4,10 +4,10 @@
 | HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
 | HU03 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. ||
 | HU04 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. ||
-| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
+| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas. ||
 | HU06 | Como paciente, eu quero realizar o cadastro no aplicativo. ||
-| HU07 | Como médico, eu quero realizar o cadastro no aplicativo para realizar consultas médicas||
-| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
+| HU07 | Como médico, eu quero realizar o cadastro no aplicativo para realizar consultas médicas.||
+| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas. ||
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
