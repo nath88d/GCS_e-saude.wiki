@@ -1,10 +1,10 @@
-| História de Usuários | Definição |
-|----------|----------|
-| HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online. |
-| HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. |
-| HU03 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. |
-| HU04 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. |
-| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas |
+| História de Usuários | Definição |Prioridade |
+|----------|----------|----------|
+| HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online. ||
+| HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
+| HU03 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. ||
+| HU04 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. ||
+| HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
 
 
 | História de Usuários | Dado | Quando | Então |
