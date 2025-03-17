@@ -1,15 +1,14 @@
 | História de Usuários | Definição |Prioridade |
 |----------|----------|----------|
-| HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online. ||
-| HU02 | Como médico, eu quero poder visualizar todos os pacientes que devo atender ||
-| HU03 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
-| HU04 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. ||
-| HU05 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. ||
-| HU06 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas. ||
-| HU07 | Como paciente, eu quero realizar o cadastro no aplicativo. ||
-| HU08 | Como médico, eu quero realizar o cadastro no aplicativo para realizar consultas médicas. ||
-| HU09 | Como paciente, eu quero realizar o login no aplicativo.  ||
-| HU10 | Como médico, eu quero realizar o login no aplicativo.  ||
+| HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online para possivelmente receber uma receita médica. ||
+| HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
+| HU03 | Como paciente, eu quero realizar o cadastro no aplicativo para acessar o aplicativo. ||
+| HU04 | Como paciente, eu quero realizar o login no aplicativo para acessar o aplicativo.  ||
+
+# Como paciente eu quero explorar o mercado de remédios
+# fazer comparações entre preços de remédios
+# saber se dois ou mais remédios são contraindicados
+# informar alergias de paciente e saber quais remédios posso comprar
 
 
 # Critérios de aceitação (linguagem gherkhin)
