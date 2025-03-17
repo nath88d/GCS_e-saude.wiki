@@ -30,7 +30,10 @@
 | HU07 | O paciente tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar e colocar suas informações. | O sistema notificará o paciente que seu cadastro já foi realizado anteriormente. |
 | HU08 | O médico não tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico. | O sistema cadastrará os dados informados pelo médico. |
 | HU08 | O médico tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico e colocar suas informações. | O sistema notificará o paciente que o cadastro já foi realizado anteriormente. |
-
+| HU09 | O paciente tenha realizado o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verifica se as informações preenchidas pelo paciente são as mesmas que as cadastradas e libera o acesso ao sistema. |
+| HU09 | O paciente não realizou o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verifica que as informações preenchidas pelo paciente não foram cadastradas anteriormente e informar ao paciente. |
+| HU10 | O médico tenha realizado o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verifica se as informações preenchidas pelo médico são as mesmas que as cadastradas e libera o acesso ao sistema. |
+| HU10 | O médico não realizou o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verifica se as informações preenchidas pelo médico são as mesmas que as cadastradas e libera o acesso ao sistema. |
 
 
 
