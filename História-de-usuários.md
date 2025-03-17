@@ -27,7 +27,7 @@
 | HU05 | Que o entregador esteja logado em seu sistema de entregas. | O entregador clicar na aba de endereços. | O sistema avisará que não há endereços para entrega no momento. |
 | HU06 | O dono de farmácia esteja logado no sistema. | O dono de farmácia clicar na aba de carteira. | O sistema exibirá seu saldo. |
 | HU07 | O paciente não tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
-| HU07 | O paciente tenha feito o cadastro no sistema paciente. | O paciente clicar na aba de cadastrar e colocar suas informações. | O sistema notifica ao paciente que o cadastro já fora realizado anteriormente. |
+| HU07 | O paciente tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar e colocar suas informações. | O sistema notifica ao paciente que o cadastro já fora realizado anteriormente. |
 | HU08 | O médico não tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico. | O sistema cadastrará os dados informados pelo médico. |
 | HU08 | O médico tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico e colocar suas informações. | O sistema notifica ao paciente que o cadastro já fora realizado anteriormente.|
 
