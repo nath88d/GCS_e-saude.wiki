@@ -23,6 +23,8 @@
 | HU05 | O dono de farmácia esteja logado no sistema. | O dono de farmácia clicar na aba de carteira. | O sistema exibirá seu saldo. |
 | HU06 | O paciente não tenha feito o cadastro no sistema. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
 | HU06 | O paciente tenha feito o cadastro no sistema. | O paciente clicar na aba de cadastrar. | O sistema notifica ao paciente que o cadastro já fora realizado anteriormente. |
+| HU07 | O médico não tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico. | O sistema cadastrará os dados informados pelo médico. |
+| HU07 | O médico tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico. | O sistema notifica ao paciente que o cadastro já fora realizado anteriormente.|
 
 
 
