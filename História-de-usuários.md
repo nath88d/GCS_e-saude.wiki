@@ -6,7 +6,7 @@
 | HU04 | Como entregador de remédios, eu gostaria de visualizar todos os endereços dos pacientes. ||
 | HU05 | Como dono de farmácia, eu gostaria de visualizar a minha carteira de vendas ||
 
-
+# Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
 |----------|----------|----------|--------|
 | HU01 | Que a pessoa está logado no sistema como paciente para conseguir realizar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica. |
