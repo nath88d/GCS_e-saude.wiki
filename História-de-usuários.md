@@ -1,5 +1,5 @@
-| História de Usuários | Definição |
-|----------|----------|
+| História de Usuários | Definição |Prioridade
+|----------|----------||----------|----------|
 | HU01 | Como paciente do aplicativo, eu quero realizar uma consulta online. |
 | HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. |
 | HU03 | Como médico, desejo identificar a autenticidade do receituário médico enviado pelo paciente. |
