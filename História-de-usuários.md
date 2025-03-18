@@ -4,12 +4,10 @@
 | HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
 | HU03 | Como paciente, eu quero realizar o cadastro no aplicativo para acessar o aplicativo. ||
 | HU04 | Como paciente, eu quero realizar o login no aplicativo para acessar o aplicativo.  ||
-
-# Como paciente eu quero explorar o mercado de remédios
-# fazer comparações entre preços de remédios
-# saber se dois ou mais remédios são contraindicados
-# informar alergias de paciente e saber quais remédios posso comprar
-
+| HU05 | Como paciente, eu quero explorar as diferentes farmácias que vendem remédio ||
+| HU06 | Como paciente, eu quero fazer comparações entre entre o preço dos remédios nas farmácias ||
+| HU07 | Como paciente, eu quero saber se dois ou mais remédios são contraindicados ||
+| HU08 | Como paciente, eu quero saber quais remédios eu posso comprar para as minhas alergias ||
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
