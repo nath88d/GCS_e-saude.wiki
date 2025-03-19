@@ -13,7 +13,7 @@
 |----------|----------|----------|--------|
 | HU01 | Que o paciente não tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
 | HU01 | Que o paciente já tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema notificará o paciente que seu cadastro já foi realizado anteriormente. |
-| HU02 | Que o paciente tenha realizado o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará se as informações preenchidas pelo paciente são as mesmas que as cadastradas e liberará o acesso ao sistema. |
+| HU02 | Que o paciente já tenha realizado seu cadastro no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará se as informações preenchidas pelo paciente são as mesmas que as cadastradas e liberará o acesso ao sistema. |
 | HU02 | Que o paciente não realizou o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará que as informações preenchidas pelo paciente não foram cadastradas anteriormente e informará ao paciente. |
 | HU03 | Que o usuário está logado no sistema como paciente para conseguir realizar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica. |
 | HU03 | Que o usuário não está logada como paciente. | O paciente clicar na aba de consultas online. | O sistema fornece uma notificação de erro na tela da pessoa. |
