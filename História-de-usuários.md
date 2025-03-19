@@ -23,3 +23,9 @@
 | HU06 | Que o paciente adicionou dois remédios que são contraindicados ao carrinho. | O paciente clicar em finalizar compra. | O sistema enviará um alerta ao usuário dizendo que os remédios são contraindicados. |
 | HU06 | Que o paciente adicionou dois remédios que não são contraindicados. | O paciente clicar em finalizar compra | O sistema não enviará nenhum. alerta e o levará para a parte de pagamento. | 
 | HU07 | Que o paciente informou quais são suas alergias. | O paciente clicar no botão de procurar remédios. | O sistema lhe informará quais são os medicamentos ideias para tratar suas alergias. |
+
+| Número de prioridade | Definição |
+| ---------- | ---------- |
+| 1 | Baixa prioridade |
+| 2 | Média prioridade |
+| 3 | Alta prioridade |
