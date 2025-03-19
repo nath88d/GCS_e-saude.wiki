@@ -4,30 +4,22 @@
 | HU02 | Como paciente, desejo enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. ||
 | HU03 | Como paciente, eu quero realizar o cadastro no aplicativo para acessar o aplicativo. ||
 | HU04 | Como paciente, eu quero realizar o login no aplicativo para acessar o aplicativo.  ||
-| HU05 | Como paciente, eu quero explorar as diferentes farmácias que vendem remédio ||
-| HU06 | Como paciente, eu quero fazer comparações entre entre o preço dos remédios nas farmácias ||
-| HU07 | Como paciente, eu quero saber se dois ou mais remédios são contraindicados ||
-| HU08 | Como paciente, eu quero saber quais remédios eu posso comprar para as minhas alergias ||
+| HU05 | Como paciente, eu quero explorar as diferentes farmácias que vendem remédio para comparar os preços ||
+| HU06 | Como paciente, eu quero saber se dois ou mais remédios são contraindicados para eu não tomá-los ||
+| HU07 | Como paciente, eu quero saber quais remédios eu posso comprar para as minhas alergias ||
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
 |----------|----------|----------|--------|
-| HU01 | Que a pessoa está logado no sistema como paciente para conseguir realizar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica. |
-| HU01 | Que a pessoa não está logada como paciente. | O paciente clicar na aba de consultas online. | O sistema fornece uma notificação de erro na tela da pessoa. |
-| HU02 | Que o médico esteja logado no sistema como médico para poder visualizar seus pacientes. | O médico clicar na aba de visualizações de pacientes. | O sistema irá mostrar todos os pacientes e horários que o médico deve atender. |
-| HU02 | Que o médico esteja logado no sistema como médico e não haja pacientes. | O médico clicar na aba de visualizações de pacientes. | O sistema  irá informar que não há pacientes no momento para ser atendido. |
-| HU03 | Que a pessoa esteja com meu receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema libera a compra após a validação do receituário médico pela API do dr. consulta. |
-| HU03 | Que a pessoa forneça um receituário médico inválido. | O paciente confirma a solicitação dos medicamentos adicionados no carrinho. | O sistema notifica e bloqueia a compra informando que o receituário médico não foi validado. |
-| HU04 | Que o médico receba um receituário médico válido do paciente. | O paciente fizer a solicitação de um remédio que requer receituário médico. | O profissional verifica a integridade do documento e envia a permissão ao sistema. |
-| HU04 | Que o médico receba um receituário médico inválido do paciente. | O paciente fizer a solicitação de um remédio que requer receituário médico. | O profissional verifica um problema na integridade do documento e nega a solicitação do sistema. |
-| HU05 | Que o entregador esteja logado em seu sistema para realizar suas entregas. | O entregador clicar na aba de endereços. | O sistema mostrará o endereço dos pacientes. |
-| HU05 | Que o entregador esteja logado em seu sistema e não haja entregas para realizar. | O entregador clicar na aba de endereços. | O sistema avisará que não há endereços para entrega no momento. |
-| HU06 | O dono de farmácia esteja logado no sistema. | O dono de farmácia clicar na aba de carteira. | O sistema exibirá seu saldo. |
-| HU07 | O paciente não tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
-| HU07 | O paciente tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar e colocar suas informações. | O sistema notificará o paciente que seu cadastro já foi realizado anteriormente. |
-| HU08 | O médico não tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico. | O sistema cadastrará os dados informados pelo médico. |
-| HU08 | O médico tenha feito o cadastro no sistema como médico. | O médico clicar na aba de cadastrar médico e colocar suas informações. | O sistema notificará o paciente que o cadastro já foi realizado anteriormente. |
-| HU09 | O paciente tenha realizado o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará se as informações preenchidas pelo paciente são as mesmas que as cadastradas e liberará o acesso ao sistema. |
-| HU09 | O paciente não realizou o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará que as informações preenchidas pelo paciente não foram cadastradas anteriormente e informará ao paciente. |
-| HU10 | O médico tenha realizado o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verificará se as informações preenchidas pelo médico são as mesmas que as cadastradas e liberará o acesso ao sistema. |
-| HU10 | O médico não realizou o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verificará se as informações preenchidas pelo médico são as mesmas que as cadastradas e liberará o acesso ao sistema. |
+| HU01 | Que o usuário está logado no sistema como paciente para conseguir realizar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornece a data e o horário disponíveis para agendamento de uma consulta médica. |
+| HU01 | Que o usuário não está logada como paciente. | O paciente clicar na aba de consultas online. | O sistema fornece uma notificação de erro na tela da pessoa. |
+| HU02 | Que o usuário esteja com meu receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema libera a compra após a validação do receituário médico pela API do dr. consulta. |
+| HU02 | Que o usuário forneça um receituário médico inválido. | O paciente confirma a solicitação dos medicamentos adicionados no carrinho. | O sistema notifica e bloqueia a compra informando que o receituário médico não foi validado. |
+| HU03 | Que o paciente não tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
+| HU03 | Que o paciente tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar e colocar suas informações. | O sistema notificará o paciente que seu cadastro já foi realizado anteriormente. |
+| HU04 | Que o paciente tenha realizado o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará se as informações preenchidas pelo paciente são as mesmas que as cadastradas e liberará o acesso ao sistema. |
+| HU04 | Que o paciente não realizou o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará que as informações preenchidas pelo paciente não foram cadastradas anteriormente e informará ao paciente. |
+| HU05 | Que o paciente esteja logado no sistema. | O usuário clicar no remédio para adicionar ao carrinho. | O sistema deverá mostrar todas as farmácias que vendem esse determinado remédio com seus respectivos preços ao lado. |
+| HU06 | Que o paciente adicionou dois remédios que são contraindicados ao carrinho. | O paciente clicar em finalizar compra. | O sistema enviará um alerta ao usuário dizendo que os remédios são contraindicados. |
+| HU06 | Que o paciente adicionou dois remédios que não são contraindicados. | O paciente clicar em finalizar compra | O sistema não enviará nenhum. alerta e o levará para a parte de pagamento. | 
+| HU07 | Que o paciente informou quais são suas alergias. | O paciente clicar no botão de procurar remédios. | O sistema lhe informará quais são os medicamentos ideias para tratar suas alergias. |
