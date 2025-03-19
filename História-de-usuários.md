@@ -31,9 +31,3 @@
 | HU09 | O paciente não realizou o login no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema verificará que as informações preenchidas pelo paciente não foram cadastradas anteriormente e informará ao paciente. |
 | HU10 | O médico tenha realizado o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verificará se as informações preenchidas pelo médico são as mesmas que as cadastradas e liberará o acesso ao sistema. |
 | HU10 | O médico não realizou o login no sistema como médico. | O médico clicar na aba de fazer o login como médico. | O sistema verificará se as informações preenchidas pelo médico são as mesmas que as cadastradas e liberará o acesso ao sistema. |
-
-
-
-•	Dado: Que tenha remédio no estoque e que o produto, por algum, não chegue ao paciente
-•	Quando: O paciente realizar a compra do remédio e colocar seu endereço
-•	Então: O sistema enviará uma mensagem de que houve um problema com o envio do remédio
