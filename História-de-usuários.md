@@ -1,7 +1,7 @@
 | História de Usuários | Definição |Prioridade |
 |----------|----------|----------|
-| HU01 | Como paciente, eu quero realizar o cadastro no aplicativo para acessar o sistema. | 3 |
-| HU02 | Como paciente, eu quero realizar o login no aplicativo para acessar o sistema.  | 3 |
+| HU01 | Como paciente, eu quero realizar o cadastro no sistema para poder acessá-lo. | 3 |
+| HU02 | Como paciente, eu quero realizar o login no sistema para poder acessá-lo.  | 3 |
 | HU03 | Como paciente, eu quero agendar uma consulta online para possivelmente receber uma receita médica. | 2 |
 | HU04 | Como paciente, que quero enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. | 3 |
 | HU05 | Como paciente, eu quero saber quais remédios eu não posso tomar de acordo com minhas alergias informadas para não comprá-los | 2 |
