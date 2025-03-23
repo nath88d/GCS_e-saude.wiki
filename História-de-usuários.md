@@ -24,8 +24,6 @@
 | HU07 | Que o paciente adicionou dois remédios que são contraindicados ao carrinho. | O paciente clicar em finalizar compra. | O sistema enviará um alerta ao usuário dizendo que os remédios são contraindicados. |
 | HU07 | Que o paciente adicionou dois remédios que não são contraindicados. | O paciente clicar em finalizar compra | O sistema não enviará nenhum alerta. | 
 
-HU05 e HU07-> quando -> tiver algum item no carrinho
-
 | Número de prioridade | Definição |
 | ---------- | ---------- |
 | 1 | Baixa prioridade |
