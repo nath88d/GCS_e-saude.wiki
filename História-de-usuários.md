@@ -14,7 +14,7 @@
 | HU01 | Que o paciente não tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema cadastrará os dados informados pelo paciente. |
 | HU01 | Que o paciente já tenha feito o cadastro no sistema como paciente. | O paciente clicar na aba de cadastrar. | O sistema notificará o paciente que seu cadastro já foi realizado anteriormente. |
 | HU02 | Que o paciente já tenha realizado seu cadastro no sistema como paciente. | O paciente clicar na aba de fazer o login como paciente. | O sistema liberará o acesso ao sistema. |
-| HU02 | Que o paciente tenha digitado alguma informação de login incorreta. | O paciente clicar na aba de fazer o login como paciente. | O sistema informará que seu usuário ou senha estão incorretos. |
+| HU02 | Que o paciente tenha digitado alguma informação de login incorreta. | O paciente clicar na aba de fazer o login como paciente. | O sistema informará que seu login ou senha estão incorretos. |
 | HU03 | Que o paciente está logado no sistema para agendar uma consulta. | O paciente clicar na aba de consultas online. | O sistema fornecerá a data e horário disponíveis para agendamento de uma consulta médica. |
 | HU03 | Que o paciente está logado no sistema e que o médico não tenha horários disponíveis para consulta. | O paciente clicar na aba de consultas online. | O sistema informará que não há médicos para atender nesta respectiva data e horário. |
 | HU04 | Que o paciente esteja com o receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema liberará a compra após a validação do receituário médico pela API do Dr. consulta. |
