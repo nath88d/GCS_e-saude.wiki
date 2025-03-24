@@ -21,7 +21,7 @@
 | HU04 | Que o paciente forneça um receituário médico inválido. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema notificará e bloqueará a compra informando que o receituário médico não foi validado. |
 | HU05 | Que o paciente informou quais são suas alergias. | O paciente adicionar o produto ao carrinho. | O sistema informará que o remédio contém substâncias que causam alergia ao paciente. |
 | HU06 | Que o paciente esteja logado no sistema. | O paciente clicar no remédio para adicionar ao carrinho. | O sistema deverá mostrar todas as farmácias que vendem esse determinado remédio com seus respectivos preços ao lado. |
-| HU07 | Que o paciente adicionou dois remédios que são contraindicados ao carrinho. | O paciente clicar em finalizar compra. | O sistema enviará um alerta ao usuário dizendo que os remédios são contraindicados. |
+| HU07 | Que o paciente adicionou dois remédios que são contraindicados ao carrinho. | O paciente clicar em finalizar compra. | O sistema enviará um alerta ao paciente dizendo que os remédios são contraindicados. |
 | HU07 | Que o paciente adicionou dois remédios que não são contraindicados. | O paciente clicar em finalizar compra | O sistema não enviará nenhum alerta. | 
 
 | Número de prioridade | Definição |
