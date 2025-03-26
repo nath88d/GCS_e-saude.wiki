@@ -21,6 +21,10 @@
 | HU04 | Que o paciente esteja com o receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema liberará a compra após a validação do receituário médico pela API do Dr. consulta. |
 | HU04 | Que o paciente forneça um receituário médico inválido. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema notificará e bloqueará a compra informando que o receituário médico não foi validado. |
 | HU05 | Que o paciente esteja logado no sistema. | O paciente clicar no remédio para adicionar ao carrinho. | O sistema deverá mostrar todas as farmácias que vendem esse determinado remédio com seus respectivos preços ao lado. |
+| HU06 |  | |  |
+| HU06 |  | |  |
+| HU07 |  | |  |
+| HU07 |  | |  |
 | HU08 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. |  |
 | HU08 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. | |
 
