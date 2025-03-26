@@ -2,8 +2,8 @@
 |----------|----------|----------|
 | HU01 | Como paciente, eu quero realizar o cadastro no sistema para poder acessá-lo. | 3 |
 | HU02 | Como paciente, eu quero realizar o login no sistema para poder acessá-lo.  | 3 |
-| HU03 | Como paciente, eu quero agendar uma consulta online para possivelmente receber uma receita médica. | 2 |
-| HU04 | Como paciente, eu quero enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. | 3 |
+| HU03 | Como paciente, eu quero agendar uma consulta online para possivelmente receber uma receita médica. | 1 |
+| HU04 | Como paciente, eu quero enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. | 2 |
 | HU05 | Como paciente, eu quero explorar as diferentes farmácias que vendem remédio para comparar os preços. | 2 |
 | HU06 | Como paciente, eu quero adicionar um item ao carrinho para posteriormente comprá-lo. | 3 |
 | HU07 | Como paciente, eu quero selecionar a melhor opção de frete para melhor adequar as minhas necessidades (preço ou prazo). | 3 |
@@ -21,8 +21,8 @@
 | HU04 | Que o paciente esteja com o receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema liberará a compra após a validação do receituário médico pela API do Dr. consulta. |
 | HU04 | Que o paciente forneça um receituário médico inválido. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema notificará e bloqueará a compra informando que o receituário médico não foi validado. |
 | HU05 | Que o paciente esteja logado no sistema. | O paciente clicar no remédio para adicionar ao carrinho. | O sistema deverá mostrar todas as farmácias que vendem esse determinado remédio com seus respectivos preços ao lado. |
-| HU06 |  | |  |
-| HU06 |  | |  |
+| HU06 | Que o paciente não tenha um carrinho salvo. | O paciente clicar em qualquer medicamento para adicionar ao carrinho. | O sistema criará e adicionará o medicamento a um novo carrinho |
+| HU06 | Que o paciente tenha um carrinho salvo. | O paciente clicar em qualquer medicamento para adicionar ao carrinho. | O sistema adicionará o medicamento ao carrinho |
 | HU07 |  | |  |
 | HU07 |  | |  |
 | HU08 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. |  |
