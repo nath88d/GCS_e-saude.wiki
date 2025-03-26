@@ -2,13 +2,8 @@
 
 | Casos de Uso| Tipo de iteração |Regras de Negócio |Entidades|Tipos de Manipulação|Total PNAs|
 |----------|----------|----------|----------|----------|----------|
-| UC-01 | 3 |  |  |  |  | 
-| UC-02 | 3 |  |  |  |  | 
-| UC-03 | 2 |  |  |  |  | 
-| UC-04 | 3 |  |  |  |  | 
-| UC-05 | 2 |  |  |  |  | 
-| UC-06 | 2 |  |  |  |  | 
-| UC-07 | 1 |  |  |  |  | 
-| UC-08 | 1 |  |  |  |  | 
-| UC-09 | 1 |  |  |  |  | 
-| UC-10 | 1 |  |  |  |  | 
+| UC-01: Cadastrar no aplicativo | 3 (complexa) |  | 1 | 2 |  | 
+| UC-02: Logar no aplicativo | 3 (complexa) |  | 1 | 1 |  | 
+| UC-03: Enviar receituário médico | 3 (complexa) |  | 1 | 1 |  | 
+| UC-04: Comparar preços com diferentes farmácias | 1 (simples) |  | 2 | 1 |  | 
+| UC-05: Finalizar compra | 1 (simples) |  | 2 | 3 |  | 
