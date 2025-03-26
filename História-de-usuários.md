@@ -5,7 +5,9 @@
 | HU03 | Como paciente, eu quero agendar uma consulta online para possivelmente receber uma receita médica. | 2 |
 | HU04 | Como paciente, eu quero enviar meu receituário médico ao sistema para adquirir os medicamentos prescritos. | 3 |
 | HU05 | Como paciente, eu quero explorar as diferentes farmácias que vendem remédio para comparar os preços. | 2 |
-| HU06 | Como paciente, eu quero finalizar a compra para adquirir meus medicamentos com o menor preço. | 3 |
+| HU06 | Como paciente, eu quero adicionar um item ao carrinho para posteriormente comprá-lo. | 3 |
+| HU07 | Como paciente, eu quero selecionar a melhor opção de frete para melhor adequar as minhas necessidades (preço ou prazo). | 3 |
+| HU08 | Como paciente, eu quero realizar o pagamento para adquirir meus medicamentos com o menor preço. | 3 |
 
 # Critérios de aceitação (linguagem gherkhin)
 | História de Usuários | Dado | Quando | Então |
@@ -19,8 +21,8 @@
 | HU04 | Que o paciente esteja com o receituário médico validado em mãos. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema liberará a compra após a validação do receituário médico pela API do Dr. consulta. |
 | HU04 | Que o paciente forneça um receituário médico inválido. | O paciente confirmar a solicitação dos medicamentos adicionados no carrinho. | O sistema notificará e bloqueará a compra informando que o receituário médico não foi validado. |
 | HU05 | Que o paciente esteja logado no sistema. | O paciente clicar no remédio para adicionar ao carrinho. | O sistema deverá mostrar todas as farmácias que vendem esse determinado remédio com seus respectivos preços ao lado. |
-| HU06 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. |  |
-| HU06 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. | |
+| HU08 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. |  |
+| HU08 | Que o paciente esteja logado no sistema. | O paciente clicar na aba de finalizar compra. | |
 
 
 | Número de prioridade | Definição |
