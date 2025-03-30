@@ -161,5 +161,12 @@
 
 - Total PUC = 29.5
 - A produtividade média da empresa é de 20 horas/PUC
+- Equipe de 4 pessoas
+
 # Estimativa de esforço
-- Esforço = 29.5PUC x 20h = 590h
+- Esforço = `29.5PUC x 20h` = `590h`
+
+# Estimativa de prazo
+- Prazo = `(590h / 4 pessoas) / 8h` = `18,4375` -> `18 dias`
+
+# Estimativa de custo
