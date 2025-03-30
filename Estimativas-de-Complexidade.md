@@ -43,7 +43,107 @@
 | Simples | Valida os dados preenchidos pelo paciente e realiza a leitura dos dados já cadastrados no sistema. | 1 |
 
 
+# UC-03: Enviar receituário médico
 
+| Tipo de iteração| Descrição | Valor |
+|----------|----------|----------|
+| Complexa | Interface que exibe um alerta solicitando o envio do receituário médico caso seja adicionado um medicamento que exija prescrição. | 3 |
+|  |                                                          | Total = 3 |
+
+| Regras de negócio| Descrição | Valor |
+|----------|----------|----------|
+| Média | RN04 - O receituário médico deve obrigatoriamente conter: Nome completo do médico e do paciente, CRM do médico, data de emissão, medicamentos prescritos e assinatura do médico. <br> RN05 - O receituário médico permanecerá salvo no nosso sistema por um período de 6 meses.| 2 |
+
+| Entidades | Descrição | Valor |
+|----------|----------|----------|
+| Simples | Paciente | 1 |
+
+
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Simples | Lê e valida o receituário médico enviado pelo paciente | 1 |
+
+
+# UC-04: Comparar preços com diferentes farmácias 
+
+| Tipo de iteração| Descrição | Valor |
+|----------|----------|----------|
+| Simples  | API de farmácias parceiras | 1 |
+| Complexa | Interface para o paciente verificar o preço do medicamento em outras farmácias | 3 |
+|  |  | Total = 4 |
+
+| Regras de negócio| Descrição | Valor |
+|----------|----------|----------|
+| Média | RN06 - Os preços dos medicamentos devem ser atualizados periodicamente por meio da integração com a API das farmácias parceiras. <br> RN07 - O sistema deve informar o nome das farmácias que possuem o medicamento, juntamente com o preço.| 2 |
+
+| Entidades | Descrição | Valor |
+|----------|----------|----------|
+| Média | Paciente e API farmácias | 2 |
+
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Complexa | O preço dos medicamentos, disponibilizados pela API farmácias podem atualizar o preço dos medicamentos a qualquer momento. | 3 |
+
+# UC-05: Adicionar um item ao carrinho
+
+| Tipo de iteração| Descrição | Valor |
+|----------|----------|----------|
+| Complexa | Interface para o paciente adicionar os medicamentos em seu carrinho de compra. | 3 |
+|  |                                                                                        | Total = 3 |
+
+| Regras de negócio| Descrição | Valor |
+|----------|----------|----------|
+| Média | RN08 - O carrinho pode conter medicamentos que são vendidos em diferentes farmácias, porém o sistema separará os pedidos por farmácias. <br> RN09 - O carrinho do paciente será salvo por 7 dias. <br> RN10 - Medicamentos que exigem apresentação de receituário médico só serão adicionados mediante o envio e aprovação da receita correspondente.| 2 |
+
+| Entidades | Descrição | Valor |
+|----------|----------|----------|
+| Simples | Paciente  | 1 |
+
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Complexa | O paciente pode ir atualizando a quantidade de itens em seu carrinho de compra. | 3 |
+
+# UC-06: Selecionar frete
+
+| Tipo de iteração| Descrição | Valor |
+|----------|----------|----------|
+| Simples  | API Loggi | 1 |
+| Complexa | Interface para o paciente escolher ou cadastrar um novo endereço de entrega. | 3 |
+|  |                                                                                      | Total = 4 |
+
+| Regras de negócio| Descrição | Valor |
+|----------|----------|----------|
+| Média | RN11 - O paciente poderá selecionar, editar ou cadastrar um novo endereço de entrega quando clicar no botão de finalizar a compra. <br> RN12 - Para cada opção de frete disponível o sistema deve exibir o valor do frete e o prazo estimado de entrega. <br> RN13 - O cálculo do frete será calculado via API da Loggi.| 2 |
+
+| Entidades | Descrição | Valor |
+|----------|----------|----------|
+| Média | Paciente e API Loggi | 2 |
+
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Média | O paciente pode criar o cadastro de um novo endereço de entrega dos medicamentos. | 2 |
+
+# UC-07: Realizar pagamento 
+
+| Tipo de iteração| Descrição | Valor |
+|----------|----------|----------|
+| Simples  | API PagSeguro | 1 |
+| Complexa | Interface para o paciente finalizar a compra. | 3 |
+|  |                                                       | Total = 4 |   
+
+ 
+| Regras de negócio| Descrição | Valor |
+|----------|----------|----------|
+| Simples | RN14 - O pagamento pode ser feito via cartão de crédito, débito ou Pix, via API PagSeguro. | 1 |
+
+
+| Entidades | Descrição | Valor |
+|----------|----------|----------|
+| Média | Paciente e API PagSeguro | 2 |
+
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Simples | A API PagSeguro lê as fornecidas pelo paciente e realiza o pagamento. | 1 |
 
 
 # Estimativas baseadas em PUC
@@ -53,7 +153,7 @@
 | UC-01: Cadastrar no aplicativo | 3 (complexa) |  | 1 | 2 |  | | | | |
 | UC-02: Logar no aplicativo | 3 (complexa) |  | 1 | 1 |  | | | | |
 | UC-03: Enviar receituário médico | 3 (complexa) |  | 1 | 1 |  | | | | |
-| UC-04: Comparar preços com diferentes farmácias | 1 (simples) |  | 2 | 1 | | | | | |
-| UC-05: Adicionar um item ao carrinho |  |  |  |  |  |  |  |  |  |
-| UC-06: Selecionar uma opção de frete |  |  |  |  |  |  |  |  |  |
-| UC-07: Realizar o pagamento |  |  |  |  |  |  |  |  |  |
+| UC-04: Comparar preços  | 1 (simples) |  | 2 | 1 | | | | | |
+| UC-05: Adicionar medicamentos ao carrinho |  |  |  |  |  |  |  |  |  |
+| UC-06: Selecionar frete |  |  |  |  |  |  |  |  |  |
+| UC-07: Realizar pagamento |  |  |  |  |  |  |  |  |  |
