@@ -69,7 +69,7 @@
 | Tipo de iteração| Descrição | Valor |
 |----------|----------|----------|
 | Simples  | API de farmácias parceiras | 1 |
-| Complexa | Interface para o paciente verificar o preço do medicamento em outras farmácias | 3 |
+| Complexa | Interface para o paciente verificar o preço do medicamento em diferentes farmácias | 3 |
 |  |  | Total = 4 |
 
 | Regras de negócio| Descrição | Valor |
