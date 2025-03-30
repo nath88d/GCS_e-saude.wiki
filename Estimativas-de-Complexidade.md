@@ -2,9 +2,11 @@
 
 
 # UC-01: Cadastrar no aplicativo
+
 | Tipo de iteração| Descrição | Valor |
 |----------|----------|----------|
 | Complexa | Interface para o paciente cadastrar-se no aplicativo | 3 |
+
 
 | Regras de negócio| Descrição | Valor |
 |----------|----------|----------|
