@@ -177,5 +177,5 @@ $$
 
 # Estimativa de custo
 $$
-\text{Custo Total} = 590h \times \text{R\$}70,00 = \text{R\$}41.300,00
+\text{Custo Total} = 590h \times 70 reais = \text{41.300,00 reais}
 $$
