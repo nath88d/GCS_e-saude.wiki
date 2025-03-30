@@ -64,7 +64,7 @@
 | Simples | Lê e valida o receituário médico enviado pelo paciente | 1 |
 
 
-# UC-04: Comparar preços com diferentes farmácias 
+# UC-04: Comparar preços
 
 | Tipo de iteração| Descrição | Valor |
 |----------|----------|----------|
@@ -84,7 +84,7 @@
 |----------|----------|----------|
 | Complexa | O preço dos medicamentos, disponibilizados pela API farmácias podem atualizar o preço dos medicamentos a qualquer momento. | 3 |
 
-# UC-05: Adicionar um item ao carrinho
+# UC-05: Adicionar medicamentos ao carrinho
 
 | Tipo de iteração| Descrição | Valor |
 |----------|----------|----------|
@@ -150,11 +150,11 @@
 
 | Casos de Uso| Tipo de iteração |Regras de Negócio |Entidades|Tipos de Manipulação|Total PNAs|Coeficiente|PA|DA|PUC|
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| UC-01: Cadastrar no aplicativo | 3 (complexa) |  | 1 | 2 |  | 1 | 8 | 18 | 4 |
-| UC-02: Logar no aplicativo | 3 (complexa) |  | 1 | 1 |  | 1 | 6 | 18 | 3 |
-| UC-03: Enviar receituário médico | 3 (complexa) |  | 1 | 1 |  | 1 | 7 | 18 | 3,5 |
-| UC-04: Comparar preços  | 1 (simples) |  | 2 | 1 | | 1 | 11 | 18 | 5,5 |
-| UC-05: Adicionar medicamentos ao carrinho |  |  |  |  |  | 1 | 9 | 18 | 4,5 |
-| UC-06: Selecionar frete |  |  |  |  |  | 1 | 10 | 18 | 5 |
-| UC-07: Realizar pagamento |  |  |  |  |  | 1 | 8 | 18 | 4 |
+| UC-01: Cadastrar no aplicativo | Complexa | Média | Simples | Média | 8 | 1 | 8 | 18 | 4 |
+| UC-02: Logar no aplicativo | Complexa | Simples | Simples | Simples | 6 | 1 | 6 | 18 | 3 |
+| UC-03: Enviar receituário médico | Complexa | Média | Simples | Simples | 7 | 1 | 7 | 18 | 3,5 |
+| UC-04: Comparar preços  | Simples e Complexa | Média | Média | Complexa | 11 | 1 | 11 | 18 | 5,5 |
+| UC-05: Adicionar medicamentos ao carrinho | Complexa | Média | Simples | Complexa | 9 | 1 | 9 | 18 | 4,5 |
+| UC-06: Selecionar frete | Simples e Complexa | Média | Média | Média | 10 | 1 | 10 | 18 | 5 |
+| UC-07: Realizar pagamento | Simples e Complexa | Simples | Média | Simples | 8 | 1 | 8 | 18 | 4 |
 | Total PUC:  |  |  |  |  |  |  |  |  | 29.5 |
