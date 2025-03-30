@@ -158,3 +158,10 @@
 | UC-06: Selecionar frete | Simples e Complexa | Média | Média | Média | 10 | 1 | 10 | 18 | 5 |
 | UC-07: Realizar pagamento | Simples e Complexa | Simples | Média | Simples | 8 | 1 | 8 | 18 | 4 |
 | Total PUC:  |  |  |  |  |  |  |  |  | 29.5 |
+
+
+- A produtividade média da empresa é de 20 horas/PUC
+- Equipe de 3 pessoas;
+- Jornada de 8 horas diárias;
+- Valor de R$ 70,00 o valor de 1 hora de trabalho
+
