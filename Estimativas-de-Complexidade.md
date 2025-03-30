@@ -150,10 +150,10 @@
 
 | Casos de Uso| Tipo de iteração |Regras de Negócio |Entidades|Tipos de Manipulação|Total PNAs|Coeficiente|PA|DA|PUC|
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| UC-01: Cadastrar no aplicativo | 3 (complexa) |  | 1 | 2 |  | 1 | 8 | 18 | |
-| UC-02: Logar no aplicativo | 3 (complexa) |  | 1 | 1 |  | 1 | 6 | 18 | |
-| UC-03: Enviar receituário médico | 3 (complexa) |  | 1 | 1 |  | 1 | 7 | 18 | |
-| UC-04: Comparar preços  | 1 (simples) |  | 2 | 1 | | 1 | 11 | 18 | |
-| UC-05: Adicionar medicamentos ao carrinho |  |  |  |  |  | 1 | 9 | 18 |  |
-| UC-06: Selecionar frete |  |  |  |  |  | 1 | 10 | 18 |  |
-| UC-07: Realizar pagamento |  |  |  |  |  | 1 | 8 | 18 |  |
+| UC-01: Cadastrar no aplicativo | 3 (complexa) |  | 1 | 2 |  | 1 | 8 | 18 | 4 |
+| UC-02: Logar no aplicativo | 3 (complexa) |  | 1 | 1 |  | 1 | 6 | 18 | 3 |
+| UC-03: Enviar receituário médico | 3 (complexa) |  | 1 | 1 |  | 1 | 7 | 18 | 3,5 |
+| UC-04: Comparar preços  | 1 (simples) |  | 2 | 1 | | 1 | 11 | 18 | 5,5 |
+| UC-05: Adicionar medicamentos ao carrinho |  |  |  |  |  | 1 | 9 | 18 | 4,5 |
+| UC-06: Selecionar frete |  |  |  |  |  | 1 | 10 | 18 | 5 |
+| UC-07: Realizar pagamento |  |  |  |  |  | 1 | 8 | 18 | 4 |
