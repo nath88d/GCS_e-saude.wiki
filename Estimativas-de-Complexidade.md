@@ -1,4 +1,4 @@
-# Estimativa baseada em Pontos de UC
+# Estimativa baseada em Pontos por UC
 
 | Casos de Uso| Tipo de iteração |Regras de Negócio |Entidades|Tipos de Manipulação|Total PNAs|Coeficiente|PA|DA|PUC|
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
