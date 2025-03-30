@@ -14,6 +14,10 @@
 |----------|----------|----------|
 | Complexa | Paciente | 1 |
 
+| Tipo de manipulação de dados | Descrição | Valor |
+|----------|----------|----------|
+| Média | Criar o cadastro do paciente | 2 |
+
 # Estimativas baseadas em PUC
 
 | Casos de Uso| Tipo de iteração |Regras de Negócio |Entidades|Tipos de Manipulação|Total PNAs|Coeficiente|PA|DA|PUC|
