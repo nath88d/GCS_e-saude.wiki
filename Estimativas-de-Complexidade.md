@@ -157,3 +157,4 @@
 | UC-05: Adicionar medicamentos ao carrinho |  |  |  |  |  | 1 | 9 | 18 | 4,5 |
 | UC-06: Selecionar frete |  |  |  |  |  | 1 | 10 | 18 | 5 |
 | UC-07: Realizar pagamento |  |  |  |  |  | 1 | 8 | 18 | 4 |
+| Total PUC:  |  |  |  |  |  |  |  |  | 29.5 |
