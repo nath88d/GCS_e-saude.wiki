@@ -163,6 +163,7 @@
 - A produtividade média da empresa é de 20 horas/PUC
 - Equipe de 4 pessoas
 - Jornada de 8 horas diárias
+- Valor de R$ 70,00 o valor de 1 hora de trabalho
 
 # Estimativa de esforço
 $$
@@ -175,3 +176,6 @@ $$
 $$
 
 # Estimativa de custo
+$$
+\text{Custo Total} = 590h \times \text{R\$}70,00 = \text{R\$}41.300,00
+$$
