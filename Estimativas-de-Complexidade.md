@@ -101,7 +101,7 @@
 
 | Tipo de manipulação de dados | Descrição | Valor |
 |----------|----------|----------|
-| Complexa | O paciente pode ir atualizando a quantidade de itens em seu carrinho de compra. | 3 |
+| Complexa | O paciente pode atualizar a quantidade de itens em seu carrinho de compra. | 3 |
 
 # UC-06: Selecionar frete
 
