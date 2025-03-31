@@ -23,7 +23,7 @@
 | RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência | Baixa | Médio | Baixa |
 | RISK08 | Perda de dados por problemas de armazenamento em nuvem | Baixa | Alto | Média |
 | RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Média | Alto | Alta |
-| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Baixa | Alto | Alta |
+| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Baixa | Alto | Média |
 ## Plano de Mitigação de Riscos
 | Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (probabilidade) | 
 |--|--|--|--|
