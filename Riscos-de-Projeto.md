@@ -8,8 +8,8 @@
 | RISK06 | Falta de planejamento elevando o prazo de entrega | Projeto - Cronograma |
 | RISK07 | Desistência de parcerias com as APIs externas | Projeto - Processo | 
 | RISK08 | Dificuldade de navegação no sistema por parte de pacientes, em específico idosos ou pessoas com deficiência | Tecnologia - Experiência com a tecnologia |
-| RISK09 |  | Tecnologia -  |
-| RISK10 |  | Tecnologia -  |
+| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Tecnologia - Software |
+| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Tecnologia - Software |
 
 ## Lista de riscos priorizados
 | Identificador | Riscos | Probabilidade | Impacto | Importância | 
