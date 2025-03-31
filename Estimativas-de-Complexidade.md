@@ -153,13 +153,13 @@
 | UC-01: Cadastrar no aplicativo | Complexa | Média | Simples | Média | 8 | 1 | 8 | 18 | 4 |
 | UC-02: Logar no aplicativo | Complexa | Simples | Simples | Simples | 6 | 1 | 6 | 18 | 3 |
 | UC-03: Enviar receituário médico | Complexa | Média | Simples | Simples | 7 | 1 | 7 | 18 | 3,5 |
-| UC-04: Comparar preços  | Simples e Complexa | Média | Média | Complexa | 11 | 1 | 11 | 18 | 5,5 |
+| UC-04: Comparar preços  | Simples e Complexa | Média | Média | Média | 10 | 1 | 10 | 18 | 5 |
 | UC-05: Adicionar medicamentos ao carrinho | Complexa | Média | Simples | Complexa | 9 | 1 | 9 | 18 | 4,5 |
-| UC-06: Selecionar frete | Simples e Complexa | Média | Média | Média | 10 | 1 | 10 | 18 | 5 |
+| UC-06: Selecionar frete | Simples e Complexa | Média | Média | Simples | 9 | 1 | 9 | 18 | 4,5 |
 | UC-07: Realizar pagamento | Simples e Complexa | Simples | Média | Simples | 8 | 1 | 8 | 18 | 4 |
-| Total PUC:  |  |  |  |  |  |  |  |  | 29.5 |
+| Total PUC:  |  |  |  |  |  |  |  |  | 28.5 |
 
-- Total PUC = 29.5
+- Total PUC = 28.5
 - A produtividade média da empresa é de 20 horas/PUC
 - Equipe de 4 pessoas
 - Jornada de 8 horas diárias
@@ -167,7 +167,7 @@
 
 # Estimativa de esforço
 $$
-\text{Esforço} = 29.5 \ \text{PUC} \times 20h = 590h
+\text{Esforço} = 28.5 \ \text{PUC} \times 20h = 590h
 $$
 
 # Estimativa de prazo
