@@ -121,7 +121,7 @@
 
 | Tipo de manipulação de dados | Descrição | Valor |
 |----------|----------|----------|
-| Média | O paciente pode criar o cadastro de um novo endereço de entrega dos medicamentos. | 2 |
+| Simples | O sistema irá ler e identificar o endereço fornecido pelo paciente. | 1 |
 
 # UC-07: Realizar pagamento 
 
@@ -143,7 +143,7 @@
 
 | Tipo de manipulação de dados | Descrição | Valor |
 |----------|----------|----------|
-| Simples | A API PagSeguro lê as fornecidas pelo paciente e realiza o pagamento. | 1 |
+| Simples | A API PagSeguro lê as informações fornecidas pelo paciente e realiza o pagamento. | 1 |
 
 
 # Estimativas baseadas em PUC
