@@ -82,7 +82,7 @@
 
 | Tipo de manipulação de dados | Descrição | Valor |
 |----------|----------|----------|
-| Complexa | O preço dos medicamentos, disponibilizados pela API farmácias podem atualizar o preço dos medicamentos a qualquer momento. | 3 |
+| Média | Criar cada registro de medicamento a partir de seu nome e valor. | 2 |
 
 # UC-05: Adicionar medicamentos ao carrinho
 
