@@ -6,8 +6,8 @@
 | RISK04 | Problemas ou falhas de comunicação com as APIs externas | Projeto - Processo |
 | RISK05 | Alto custo para a produção do sistema | Projeto - Orçamento |
 | RISK06 | Falta de planejamento elevando o prazo de entrega | Projeto - Cronograma |
-| RISK07 | Desistência de parcerias com as APIs externas | Projeto - Processo | 
-| RISK08 | Dificuldade de navegação no sistema por parte de pacientes, em específico idosos ou pessoas com deficiência | Tecnologia - Experiência com a tecnologia |
+| RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência | Projeto - Processo |
+| RISK08 | Perda de dados por problemas de armazenamento em nuvem | Tecnologia - Software |
 | RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Tecnologia - Software |
 | RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Tecnologia - Software |
 
