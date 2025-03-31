@@ -14,16 +14,16 @@
 ## Lista de riscos priorizados
 | Identificador | Riscos | Probabilidade | Impacto | Importância | 
 |--|--|--|--|--|
-| RISK01 | Ocorrer a falta de algum integrante da equipe |  |  |  |
-| RISK02 | Falta de qualificação de algum integrante da equipe para realizar a sua função |  |  |  |
-| RISK03 | Falta de comunicação direta com o cliente |  |  |  |
-| RISK04 | Problemas ou falhas de comunicação com as APIs externas |  |  |  |
-| RISK05 | Alto custo para a produção do sistema |  |  |  |
-| RISK06 | Falta de planejamento elevando o prazo de entrega |  |  |  |
-| RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência |  |  |  |
-| RISK08 | Perda de dados por problemas de armazenamento em nuvem |  |  |  |
-| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos |  |  |  |
-| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão |  |  |  |
+| RISK01 | Ocorrer a falta de algum integrante da equipe | Alta | Médio | Alta |
+| RISK02 | Falta de qualificação de algum integrante da equipe para realizar a sua função | Baixa | Médio | Baixa |
+| RISK03 | Falta de comunicação direta com o cliente | Baixa | Alto | Média |
+| RISK04 | Problemas ou falhas de comunicação com as APIs externas | Baixa | Alto | Média |
+| RISK05 | Alto custo para a produção do sistema | Alta | Alto | Alta |
+| RISK06 | Falta de planejamento elevando o prazo de entrega | Média | Alto | Alta |
+| RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência | Baixa | Médio | Baixa |
+| RISK08 | Perda de dados por problemas de armazenamento em nuvem | Baixa | Alto | Média |
+| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Média | Alto | Alta |
+| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Baixa | Alto | Alta |
 ## Plano de Mitigação de Riscos
 | Identificador | Descrição do Risco | Ação de mitigação (probabilidade) | Ação de mitigação (probabilidade) | 
 |--|--|--|--|
