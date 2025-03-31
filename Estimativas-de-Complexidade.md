@@ -167,15 +167,15 @@
 
 # Estimativa de esforço
 $$
-\text{Esforço} = 28.5 \ \text{PUC} \times 20h = 590h
+\text{Esforço} = 28.5 \ \text{PUC} \times 20h = 570h
 $$
 
 # Estimativa de prazo
 $$
-\text{Prazo} =\frac{590h}{4 pessoas} = 147.5 \quad \Rightarrow \quad \frac{147.5}{8 horas} = 18.4375 \Rightarrow \text{18 dias}
+\text{Prazo} =\frac{570h}{4 pessoas} = 142.5 \quad \Rightarrow \quad \frac{142.5}{8 horas} = 17,8125 \Rightarrow \text{18 dias}
 $$
 
 # Estimativa de custo
 $$
-\text{Custo Total} = 590h \times 70 reais = \text{41.300,00 reais}
+\text{Custo Total} = 570h \times 70 reais = \text{39.900,00 reais}
 $$
