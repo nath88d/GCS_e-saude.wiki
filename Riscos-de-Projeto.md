@@ -33,10 +33,10 @@
 | RISK04 | Problemas ou falhas de comunicação com as APIs externas | Fazer um monitoramento preventivo das APIs | Possuir outras opções de APIs |
 | RISK05 | Alto custo para a produção do sistema | Buscar parcerias com mais empresas | Redução de custos |
 | RISK06 | Falta de planejamento elevando o prazo de entrega |  | Revisar o andamento do projeto de semana em semana |
-| RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência |  |  |
-| RISK08 | Perda de dados por problemas de armazenamento em nuvem |  |  |
-| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos |  |  |
-| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão |  |  |
+| RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência | Criar testes de usabilidade para testar a navegação com os clientes | Oferecer tutoriais de como de todas as funcionalidades de sistema |
+| RISK08 | Perda de dados por problemas de armazenamento em nuvem | Escolher um provedor de nuvem de alta confiabilidade | Backups regulares para garantir recuperação dos dados |
+| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Realizar auditorias de segurança frequentes | Aumentar a segurança do sistema com o uso de criptografia |
+| RISK10 | Servidores instáveis ocasionando falhas constantes de conexão |  | Monitorar os servidores em tempo real |
 ## Plano de Contingência de Riscos
 | Identificador | Descrição do Risco | Ação de Contingência |
 |--|--|--|
