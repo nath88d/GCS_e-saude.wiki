@@ -21,35 +21,35 @@
 
 | Identificação | Tarefa 03 |
 | -- | -- |
-| Nome da Tarefa |  |
-| Dados de Entrada |  |
-| Detalhamento do passo a passo da Tarefa |  |
-| Dados de Saída |  |
+| Nome da Tarefa | Enviar receituário médico |
+| Dados de Entrada | Receituário médico |
+| Detalhamento do passo a passo da Tarefa | Caso o paciente adicione ao carrinho medicamentos que exijam receita médica, o sistema solicitará o envio da receita para que aquele medicamento possa ser adquirido. |
+| Dados de Saída | Possibilidade de finalizar a compra dos medicamentos |
 
 | Identificação | Tarefa 04 |
 | -- | -- |
-| Nome da Tarefa |  |
-| Dados de Entrada |  |
-| Detalhamento do passo a passo da Tarefa |  |
-| Dados de Saída |  |
+| Nome da Tarefa | Comparar preços |
+| Dados de Entrada | ID do medicamento |
+| Detalhamento do passo a passo da Tarefa | O paciente clica em um medicamento. <br> O sistema integra uma API externa de farmácias que exibe todas as farmácias que comercializam o medicamento desejado, juntamente com seus respectivos preços. |
+| Dados de Saída | Preço do medicamento em diferentes farmácias |
 
 | Identificação | Tarefa 05 |
 | -- | -- |
-| Nome da Tarefa |  |
-| Dados de Entrada |  |
-| Detalhamento do passo a passo da Tarefa |  |
-| Dados de Saída |  |
+| Nome da Tarefa | Adicionar medicamentos ao carrinho |
+| Dados de Entrada | ID do medicamento |
+| Detalhamento do passo a passo da Tarefa | O paciente clica no medicamento para adicionar ao carrinho. <br> O sistema adiciona o medicamento ao carrinho do paciente. |
+| Dados de Saída | Preço total do carrinho |
 
 | Identificação | Tarefa 06 |
 | -- | -- |
-| Nome da Tarefa |  |
-| Dados de Entrada |  |
-| Detalhamento do passo a passo da Tarefa |  |
-| Dados de Saída |  |
+| Nome da Tarefa | Selecionar frete |
+| Dados de Entrada | Itens no carrinho |
+| Detalhamento do passo a passo da Tarefa | Através da API da Loggi, consultamos o preço de diferentes tipos de entrega. |
+| Dados de Saída | Os diferentes preços de frete dependendo do tipo de entrega |
 
 | Identificação | Tarefa 07 |
 | -- | -- |
-| Nome da Tarefa |  |
-| Dados de Entrada |  |
-| Detalhamento do passo a passo da Tarefa |  |
-| Dados de Saída |  |
+| Nome da Tarefa | Realizar pagamento |
+| Dados de Entrada | Itens no carrinho  |
+| Detalhamento do passo a passo da Tarefa | O paciente com itens no carrinho clica na aba de finalizar compra. <br> O sistema utiliza uma API externa da Loggi para calcular automaticamente o valor do frete, baseado na escolha do paciente, e o prazo estimado de entrega com base no CEP informado. <br> O sistema exibe um resumo do pedido: itens, quantidades, preços, valor do frete (via Loggi), total e endereço de entrega. <br> O sistema utiliza uma API externa do PagSeguro para a realização da compra dos medicamentos. <br> O paciente é encaminhado à plataforma terceirizada do PagSeguro para realizar a compra. <br> Com a confirmação do PagSeguro, o sistema registra a compra, gera o número do pedido e exibe uma mensagem de confirmação ao paciente. |
+| Dados de Saída | Realização da compra dos medicamentos |
