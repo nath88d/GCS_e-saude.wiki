@@ -40,15 +40,15 @@
 ## Plano de Contingência de Riscos
 | Identificador | Descrição do Risco | Ação de Contingência |
 |--|--|--|
-| RISK01 | Ocorrer a falta de algum integrante da equipe |  |
+| RISK01 | Ocorrer a falta de algum integrante da equipe | Pedir prorrogação do prazo de entrega |
 | RISK02 | Falta de qualificação de algum integrante da equipe para realizar a sua função | Redirecionar a tarefa para uma pessoa mais qualificada |
-| RISK03 | Falta de comunicação direta com o cliente |  |
+| RISK03 | Falta de comunicação direta com o cliente | Nomear uma pessoa para ficar responsável por manter a comunicação com o cliente ativa |
 | RISK04 | Problemas ou falhas de comunicação com as APIs externas | Trocar de API para outra mais estável |
 | RISK05 | Alto custo para a produção do sistema | Renegociar o orçamento com os stakeholders |
 | RISK06 | Falta de planejamento elevando o prazo de entrega | Priorizar o desenvolvimento das partes mais essenciais do produto |
 | RISK07 | Dificuldade de navegação no sistema por parte de pacientes, em específico, idosos ou pessoas com deficiência | Disponibilizar suporte via telefone ou WhatsApp |
-| RISK08 | Perda de dados por problemas de armazenamento em nuvem |  |
-| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos |  |
+| RISK08 | Perda de dados por problemas de armazenamento em nuvem | Restaurar o backup mais recente e informar a todos |
+| RISK09 | Vulnerabilidade do sistema contra ataque cibernéticos | Desconectar os sistemas afetados e iniciar uma análise para conter o ataque |
 | RISK10 | Servidores instáveis ocasionando falhas constantes de conexão | Limitar funcionalidades secundárias para evitar instabilidades |
 ## Monitoramento de Riscos
 | Identificador | Descrição do Risco | Mitigação | Contingência | Status |
