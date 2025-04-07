@@ -182,3 +182,6 @@ $$
 
 # Cronograma
 ![](https://github.com/nath88d/GCS_e-saude/blob/main/Captura%20de%20tela%202025-04-07%20190224.png)
+
+# Kanban
+![](https://raw.githubusercontent.com/nath88d/GCS_e-saude/refs/heads/main/kanban.png)
