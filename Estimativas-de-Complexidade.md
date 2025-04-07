@@ -172,7 +172,7 @@ $$
 
 # Estimativa de prazo
 $$
-\text{Prazo} =\frac{570h}{4 pessoas} = 142.5 \quad \Rightarrow \quad \frac{142.5}{32 horas} = 4,4531 \Rightarrow \text{4 dias}
+\text{Prazo} =\frac{570h}{4 pessoas} = 142.5 \quad \Rightarrow \quad \frac{142.5}{8 horas x 4 pessoas = 32} = 4,4531 \Rightarrow \text{4 dias}
 $$
 
 # Estimativa de custo
