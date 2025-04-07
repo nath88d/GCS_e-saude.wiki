@@ -179,3 +179,6 @@ $$
 $$
 \text{Custo Total} = 570h \times 70 reais = \text{39.900,00 reais}
 $$
+
+# Cronograma
+![](https://github.com/nath88d/GCS_e-saude/blob/main/Captura%20de%20tela%202025-04-07%20190224.png)
