@@ -1,6 +1,8 @@
 ## Processo As Is: Compra de Medicamentos
 ![Notação BPMN](https://raw.githubusercontent.com/nath88d/GCS_e-saude/refs/heads/main/Imagens/DiagramaASIS.drawio.png)
 
+Atualmente, muitas pessoas precisam se deslocar até as farmácias para realizar a compra de medicamentos, o que pode ser um desafio para idosos ou para aqueles com algum tipo de deficiência que dificulte a locomoção. Com o nosso aplicativo, esse processo se torna mais acessível, permitindo que os usuários façam suas compras de forma virtual, sem sair de casa. Além disso, quando uma pessoa vai até uma farmácia física, geralmente encontra apenas uma opção de preço para o medicamento desejado. Com o nosso aplicativo, o usuário tem acesso a várias opções de preços, visualizando as farmácias e seus respectivos valores, o que possibilita a escolha pela opção mais econômica.
+
 ## Processo To Be: Compra de Medicamentos
 ![Notação BPMN](https://raw.githubusercontent.com/nath88d/GCS_e-saude/refs/heads/main/Imagens/DiagramaTOBE.drawio.png)
 
