@@ -49,32 +49,32 @@
 ### UC-05: Adicionar medicamentos ao carrinho
 | Identificação | UC-05 Adicionar medicamentos ao carrinho |
 | -- | -- |
-| Descrição |  |
-| Ator |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Excesso |  |
+| Descrição | O sistema adiciona ao carrinho os remédios selecionados pelo paciente. |
+| Ator | Paciente |
+| Pré-condição | O paciente deve estar logado no aplicativo |
+| Pós-condição | - |
+| Fluxo Principal | 1- O paciente clica no medicamento. <br> 2- O sistema adiciona os medicamentos no carrinho. |
+| Fluxo Alternativo | - |
+| Fluxo de Excesso | - |
 
 ### UC-06: Selecionar frete
 | Identificação | UC-06 Selecionar frete |
 | -- | -- |
-| Descrição |  |
-| Ator |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Excesso |  |
+| Descrição | O sistema mostra os diferentes fretes gerados pela API da Loggi |
+| Ator | Paciente e API Loggi |
+| Pré-condição | O paciente deve estar logado no aplicativo <br> O paciente deve ter finalizado a compra com itens em seu carrinho |
+| Pós-condição | - |
+| Fluxo Principal | 1- O paciente com itens no carrinho clica na aba de finalizar compra. <br> 2- O paciente coloca o seu CEP e endereço <br> 3- O sistema utiliza uma API externa da Loggi para calcular automaticamente o valor do frete e o prazo estimado de entrega com base no CEP informado. <br> 4- O paciente escolhe um dos fretes informados pela API da Loggi. |
+| Fluxo Alternativo | - |
+| Fluxo de Excesso | - |
 
 ### UC-07: Realizar pagamento
 | Identificação | UC-07 Realizar pagamento |
 | -- | -- |
-| Descrição |  |
-| Ator |  |
-| Pré-condição |  |
-| Pós-condição |  |
-| Fluxo Principal |  |
-| Fluxo Alternativo |  |
-| Fluxo de Excesso |  |
+| Descrição | Realizar a compra dos medicamentos |
+| Ator | Paciente e API PagSeguro |
+| Pré-condição | O paciente deve estar logado no aplicativo <br> O paciente deve ter selecionado uma das opções de frete |
+| Pós-condição | O sistema registra a compra, gera o número do pedido e exibe uma mensagem de confirmação ao paciente. |
+| Fluxo Principal | 1- O paciente escolhe o método de pagamento (via PagSeguro). <br> 2- O sistema utiliza uma API externa do PagSeguro para a realização da compra dos medicamentos. <br> 3- O sistema registra a compra, gera o número do pedido e exibe uma mensagem de confirmação ao paciente. <br> 4- O sistema exibe um resumo do pedido: itens, quantidades, preços, valor do frete (via Loggi), total e endereço de entrega. |
+| Fluxo Alternativo | 2a - A compra não foi aprovada pelo PagSeguro <br> 2b - Voltar para etapa 1 |
+| Fluxo de Excesso | - |
