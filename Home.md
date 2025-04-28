@@ -1,4 +1,4 @@
-# Plano de Gestão de Configuração de Software - GCS
+# Software de Venda de Medicamentos Online
 ## Responsáveis:
 - Felipe Orlando Lanzara (Scrum Master)
 - Gabriel Destro (Gerente)
